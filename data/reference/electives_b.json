@@ -1,0 +1,147 @@
+[
+  {
+    "course_code": "DLBMIUID1-01",
+    "title": "Gestaltung und Ergonomie von User Interfaces",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBSEPITI-01_D",
+    "title": "IT-Infrastruktur",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBAVRECC",
+    "title": "Einführung in Computer Graphics",
+    "ects": "5",
+    "assessment_type": "ADVANCED_WORKBOOK",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBAVRSEGAXR",
+    "title": "Seminar: Ethische und gesellschaftliche Aspekte von XR",
+    "ects": "5",
+    "assessment_type": "TERM_PAPER",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBUXUXP-01",
+    "title": "UX-Prototyping",
+    "ects": "5",
+    "assessment_type": "TERM_PAPER",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBPAWSCLES",
+    "title": "Project: AWS - Cloud Essentials",
+    "ects": "5",
+    "assessment_type": "PROJECT_REPORT",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBPAWSCLAD",
+    "title": "Project: AWS - Cloud Advanced",
+    "ects": "5",
+    "assessment_type": "PROJECT_REPORT",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBCSESPB_D",
+    "title": "Grundzüge des System-Pentestings",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBCSEEFT1_D",
+    "title": "Threat Modeling",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true,
+    "prerequisites": ["IREN01", "DLBCSRE01"]
+  },
+  {
+    "course_code": "DLBROIR-01_D",
+    "title": "Einführung in die Robotik",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBROES_D",
+    "title": "Embedded Systems",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBDBSC",
+    "title": "Statistical Computing",
+    "ects": "5",
+    "assessment_type": "CASE_STUDY",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBDSEDAV_D",
+    "title": "Explorative Datenanalyse und Visualisierung",
+    "ects": "5",
+    "assessment_type": "TERM_PAPER",
+    "is_elective": true,
+    "prerequisites": [
+      [
+        "DLBDSIPWP01",
+        "DLBDSIPWP01_D"
+      ],
+      [
+        "DLBDSOOFPP01",
+        "DLBDSOOFPP01_D"
+      ]
+    ]
+  },
+  {
+    "course_code": "DLBBUIDUE",
+    "title": "Datenmanagement und ETL",
+    "ects": "5",
+    "assessment_type": ["EXAM", "CASE_STUDY"],
+    "is_elective": true,
+    "prerequisites": ["IWBI01"]
+  },
+  {
+    "course_code": "DLBDBPBI",
+    "title": "Projekt: Business Intelligence",
+    "ects": "5",
+    "assessment_type": "PROJECT_REPORT",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBAIINLP_D",
+    "title": "Einführung in NLP",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBAIPNLP_D",
+    "title": "Projekt: NLP",
+    "ects": "5",
+    "assessment_type": "PROJECT_REPORT",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBDBCM",
+    "title": "Change Management",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBWIPDTIT",
+    "title": "Projekt: Design Thinking für IT",
+    "ects": "5",
+    "assessment_type": "PORTFOLIO",
+    "is_elective": true
+  }
+]

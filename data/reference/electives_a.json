@@ -1,0 +1,114 @@
+[
+  {
+    "course_code": "DLBINGEDS",
+    "title": "Einführung in Datenschutz und IT-Sicherheit",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBDSCC_D",
+    "title": "Cloud Computing",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBMIAMVR1",
+    "title": "Augmented, Mixed und Virtual Reality",
+    "ects": "5",
+    "assessment_type": ["EXAM", "ADVANCED_WORKBOOK"],
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBMIAMVR2",
+    "title": "Projekt: X-Reality",
+    "ects": "5",
+    "assessment_type": "PROJECT_REPORT",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBKDDSV-02",
+    "title": "Designgrundlagen: sehen und verstehen",
+    "ects": "5",
+    "assessment_type": "CREATIVE_WORKBOOK",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBMIUEX1-01",
+    "title": "User Experience",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBISIC2-01",
+    "title": "Kryptografische Verfahren",
+    "ects": "5",
+    "assessment_type": "CASE_STUDY",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBWINGM",
+    "title": "Grundlagen der Mathematik",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBINGEIT",
+    "title": "Einführung in das Internet of Things",
+    "ects": "5",
+    "assessment_type": ["EXAM", "PROJECT_PRESENTATION"],
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBDSIDS-01_D",
+    "title": "Einführung in Data Science",
+    "ects": "5",
+    "assessment_type": "ADVANCED_WORKBOOK",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBDBDL",
+    "title": "Deep Learning",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBDBBI",
+    "title": "Business Intelligence",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBDSOOFPP_D",
+    "title": "Projekt: Objektorientierte und funktionale Programmierung mit Python",
+    "ects": "5",
+    "assessment_type": "PORTFOLIO",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBDSEAIS1_D",
+    "title": "Artificial Intelligence",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "BBWL-01",
+    "title": "Betriebswirtschaftslehre",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBUXEUR",
+    "title": "Einführung in User Research",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  }
+]

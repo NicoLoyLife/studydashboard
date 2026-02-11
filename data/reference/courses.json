@@ -1,0 +1,230 @@
+[
+  {
+    "course_code": "IGIS01-01",
+    "title": "Grundlagen der Softwaretechnik",
+    "ects": 5,
+    "assessment_type": "EXAM",
+    "recommended_semester": 1,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "DLBWIRITT01",
+    "title": "Einführung in das wissenschaftliche Arbeiten für IT und Technik",
+    "ects": 5,
+    "assessment_type": "ADVANCED_WORKBOOK",
+    "recommended_semester": 1,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "IREN01",
+    "title": "Requirements Engineering",
+    "ects": 5,
+    "assessment_type": "EXAM",
+    "recommended_semester": 1,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "DLBDSIPWP01_D",
+    "title": "Einführung in die Programmierung mit Python",
+    "ects": 5,
+    "assessment_type": "EXAM",
+    "recommended_semester": 1,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "DLBFTPPP01",
+    "title": "Projekt: Programmierung mit Python",
+    "ects": 5,
+    "assessment_type": "PROJECT_PRESENTATION",
+    "recommended_semester": 1,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "IPWA01-01",
+    "title": "Programmierung von Webanwendungsoberflächen",
+    "ects": 5,
+    "assessment_type": ["EXAM", "CASE_STUDY"],
+    "recommended_semester": 2,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "DLBCSOOPJ01_D",
+    "title": "Grundlagen der objektorientierten Programmierung mit Java",
+    "ects": 5,
+    "assessment_type": "EXAM",
+    "recommended_semester": 2,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "IDBS01",
+    "title": "Datenmodellierung und Datenbanksysteme",
+    "ects": 5,
+    "assessment_type": "EXAM",
+    "recommended_semester": 2,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "ISPE01",
+    "title": "Spezifikation",
+    "ects": 5,
+    "assessment_type": "EXAM",
+    "recommended_semester": 2,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "DLBITPEWP01",
+    "title": "Projekt: Einstieg in die Web-Programmierung",
+    "ects": 5,
+    "assessment_type": "PORTFOLIO",
+    "recommended_semester": 2,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "DLBIADPS01-01",
+    "title": "Algorithmen, Datenstrukturen und Programmiersprachen",
+    "ects": 5,
+    "assessment_type": "ADVANCED_WORKBOOK",
+    "recommended_semester": 3,
+    "is_elective": false,
+    "prerequisites": [
+      "DLBDSIPWP01_D"
+    ]
+  },
+  {
+    "course_code": "DLBSEPDOCD01_D",
+    "title": "DevOps und Continuous Delivery",
+    "ects": 5,
+    "assessment_type": "CASE_STUDY",
+    "recommended_semester": 3,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "DLBSESA01",
+    "title": "Software-Architektur",
+    "ects": 5,
+    "assessment_type": "CASE_STUDY",
+    "recommended_semester": 3,
+    "is_elective": false,
+    "prerequisites": [
+      [
+        "DLBDSOOFPP01",
+        "IOBP01"
+      ],
+      [
+        "IREN01",
+        "ISPE01"
+      ],
+      "IDBS01"
+    ]
+  },
+  {
+    "course_code": "IQSS01",
+    "title": "Qualitätssicherung im Softwareprozess",
+    "ects": 5,
+    "assessment_type": "EXAM",
+    "recommended_semester": 3,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "DLBMINPAPCC01",
+    "title": "Projekt: Allgemeine Programmierung mit C/C++",
+    "ects": 5,
+    "assessment_type": "PORTFOLIO",
+    "recommended_semester": 3,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "DLBSEPENIT01_D",
+    "title": "Ethik und Nachhaltigkeit in der IT",
+    "ects": 5,
+    "assessment_type": "CASE_STUDY",
+    "recommended_semester": 4,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "DLBWIWTMAS01",
+    "title": "Techniken und Methoden der agilen Softwareentwicklung",
+    "ects": 5,
+    "assessment_type": "EXAM",
+    "recommended_semester": 4,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "DLBCSEMSE01-01_D",
+    "title": "Mobile Software Engineering",
+    "ects": 5,
+    "assessment_type": "CASE_STUDY",
+    "recommended_semester": 4,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "ISSE01",
+    "title": "Seminar: Software Engineering",
+    "ects": 5,
+    "assessment_type": "TERM_PAPER",
+    "recommended_semester": 4,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "ISEF01",
+    "title": "Projekt: Software Engineering",
+    "ects": 5,
+    "assessment_type": "PROJECT_REPORT",
+    "recommended_semester": 4,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "DLBSEPCP01_D",
+    "title": "Projekt: Cloud Programming",
+    "ects": 5,
+    "assessment_type": "PORTFOLIO",
+    "recommended_semester": 5,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "DLBSEPPSD01-01_D",
+    "title": "Projekt: Software Development mit KI",
+    "ects": 5,
+    "assessment_type": "PROJECT_PRESENTATION",
+    "recommended_semester": 6,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "BBAK01",
+    "title": "Bachelorarbeit",
+    "ects": 9,
+    "assessment_type": "THESIS",
+    "recommended_semester": 6,
+    "is_elective": false,
+    "prerequisites": []
+  },
+  {
+    "course_code": "BBAK02",
+    "title": "Kolloquium",
+    "ects": 5,
+    "assessment_type": "COLLOQUIUM",
+    "recommended_semester": 6,
+    "is_elective": false,
+    "prerequisites": []
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "course_code": "DLBIHK",
+    "title": "Interkulturelle und ethische Handlungskompetenzen",
+    "ects": "5",
+    "assessment_type": "CASE_STUDY",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBKA",
+    "title": "Kollaboratives Arbeiten",
+    "ects": "5",
+    "assessment_type": "PROJECT_PRESENTATION",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBIIUG",
+    "title": "Informatik und Gesellschaft",
+    "ects": "5",
+    "assessment_type": "TERM_PAPER",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBLODB-01",
+    "title": "Digitale Business-Modelle",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "IPMG-01",
+    "title": "IT-Projektmanagement",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBCCOEDAH",
+    "title": "Project: Digitalization and Automation Hackathon",
+    "ects": "5",
+    "assessment_type": "PORTFOLIO",
+    "is_elective": true
+  }
+]

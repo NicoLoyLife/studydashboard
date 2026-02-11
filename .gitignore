@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+htmlcov/
+.coverage
+.idea/
+data/user/
+data/user_backup/

@@ -1,0 +1,159 @@
+[
+  {
+    "course_code": "DLBCSDSJCL2_D",
+    "title": "Datenstruktur und Java-Klassenbibliothek",
+    "ects": "5",
+    "assessment_type": "ADVANCED_WORKBOOK",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBITOWAWBI-01",
+    "title": "Programmierung von Web-Anwendungen - webbasierte betriebliche Informationssysteme",
+    "ects": "5",
+    "assessment_type": "CASE_STUDY",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBAVROOPC",
+    "title": "Objektorientierte Programmierung mit C#",
+    "ects": "5",
+    "assessment_type": "ADVANCED_WORKBOOK",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBAVRAEU",
+    "title": "Anwendungsentwicklung mit Unity",
+    "ects": "5",
+    "assessment_type": "CREATIVE_WORKBOOK",
+    "is_elective": true,
+    "prerequisites": ["DLBAVROOPC01"]
+  },
+  {
+    "course_code": "DLBMDMMD-01",
+    "title": "Mobile App Design",
+    "ects": "5",
+    "assessment_type": "CREATIVE_WORKBOOK",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBKDPAPPD",
+    "title": "Projekt: Applikationsdesign",
+    "ects": "5",
+    "assessment_type": "PORTFOLIO",
+    "is_elective": true,
+    "prerequisites": ["DLBMDMMD01-01"]
+  },
+  {
+    "course_code": "DLBCSEDCSW_D",
+    "title": "DevSecOps und gängige Software-Schwachstellen",
+    "ects": "5",
+    "assessment_type": "TERM_PAPER",
+    "is_elective": true,
+    "prerequisites": [
+      ["DLBCSESPB01_D","DLBCSESPB01_E"]
+    ]
+  },
+  {
+    "course_code": "DLBCSEEDSO1_D",
+    "title": "Projekt: Agiles DevSecOps-Software-Engineering",
+    "ects": "5",
+    "assessment_type": "PROJECT_REPORT",
+    "is_elective": true,
+    "prerequisites": [
+      ["DLBWIWTMAS01", "IWNF01_E"]
+    ]
+  },
+  {
+    "course_code": "DLBROST_D",
+    "title": "Sensorik",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBAETWST2",
+    "title": "Projekt: Sensoren und Aktoren",
+    "ects": "5",
+    "assessment_type": "PROJECT_REPORT",
+    "is_elective": true,
+    "prerequisites": ["DLBROST01_D"]
+  },
+  {
+    "course_code": "DLBDSCC_D",
+    "title": "Cloud Computing",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBPDWDDAIT2",
+    "title": "Projekt: Design für das Internet of Things",
+    "ects": "5",
+    "assessment_type": "PORTFOLIO",
+    "is_elective": true,
+    "prerequisites": ["DLBINGEIT01"]
+  },
+  {
+    "course_code": "DLBDSEDA1_D",
+    "title": "Advanced Data Analysis",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBDSEDE1",
+    "title": "Data Engineering",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBDSEDE2",
+    "title": "Project: Data Engineering",
+    "ects": "5",
+    "assessment_type": "PORTFOLIO",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBPKIEKPT1",
+    "title": "Projekt: KI-Exzellenz mit kreativen Prompt-Techniken",
+    "ects": "5",
+    "assessment_type": "PROJECT_PRESENTATION",
+    "is_elective": true
+  },  
+  {
+    "course_code": "DLBFMPGKIU",
+    "title": "Projekt: Generative KI im Unternehmenskontext",
+    "ects": "5",
+    "assessment_type": "PORTFOLIO",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBKPSGUV",
+    "title": "Gesprächsführung und Verhandlungstechniken",
+    "ects": "5",
+    "assessment_type": "EXAM",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBBWOB",
+    "title": "Verhalten in Organisationen",
+    "ects": "5",
+    "assessment_type": "CASE_STUDY",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBSG1",
+    "title": "Studium Generale I",
+    "ects": "5",
+    "assessment_type": "OTHER",
+    "is_elective": true
+  },
+  {
+    "course_code": "DLBSG2",
+    "title": "Studium Generale II",
+    "ects": "5",
+    "assessment_type": "OTHER",
+    "is_elective": true
+  }
+]
