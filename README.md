@@ -84,7 +84,3 @@ studydashboard/
 │   └── user/                # Dynamische Benutzerdaten (Profil, Einschreibung)
 └── tests/                   # Unit-Tests
 ```
-
-## Weitere Dokumentation
-
-- `INSTALLATIONSANLEITUNG.md` – Installationsanleitung
